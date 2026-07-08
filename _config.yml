@@ -1,0 +1,20 @@
+title: "Biyanka Thejani"
+description: "QA engineer"
+baseurl: ""
+url: "https://wbiyanka.github.io"
+github_username: "wbiyanka"
+author: "Biyanka Thejani"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - README.md

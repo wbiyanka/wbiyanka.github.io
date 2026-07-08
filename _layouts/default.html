@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.title and page.title != 'About' %}{{ page.title }} &mdash; {% endif %}{{ site.title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <div id="wrapper">
+
+    <div id="header">
+      <div class="header-deco"></div>
+      <div id="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></div>
+      <div id="site-desc">{{ site.description }}</div>
+      <div class="header-deco"></div>
+    </div>
+
+    <div id="nav">
+      {% assign current = page.title | default: 'About' %}
+      <a href="{{ '/' | relative_url }}" {% if current == 'About' or page.layout == 'default' and page.url == '/' %}class="active"{% endif %}>about</a>
+      <span class="sep">&#10022;</span>
+      <a href="{{ '/blog' | relative_url }}" {% if current == 'Blog' %}class="active"{% endif %}>blog</a>
+      <span class="sep">&#10022;</span>
+      <a href="{{ '/repositories' | relative_url }}" {% if current == 'Repositories' %}class="active"{% endif %}>repositories</a>
+      <span class="sep">&#10022;</span>
+      <a href="{{ '/resume' | relative_url }}" {% if current == 'Resume' %}class="active"{% endif %}>resume</a>
+    </div>
+
+    <div id="main">
+      {{ content }}
+    </div>
+
+    <div id="footer">
+      &copy; {{ site.time | date: '%Y' }} {{ site.author }} &mdash;
+      <a href="https://github.com/{{ site.github_username }}">github.com/{{ site.github_username }}</a>
+    </div>
+
+  </div>
+</body>
+</html>

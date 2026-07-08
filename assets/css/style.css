@@ -1,0 +1,471 @@
+/* Rose & Gold theme
+   rose:     #d4828f   light rose:  #f8e8ea   border rose: #f0d5d8
+   gold:     #d4a84c   light gold:  #f5e6c8   border gold: #e8d5a0
+   bg:       #fefaf5   surface:     #ffffff
+   text:     #4a3840   muted:       #b89440   subtle: #9a8490
+*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fefaf5;
+  color: #4a3840;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+a {
+  color: #d4828f;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #d4a84c;
+}
+
+#wrapper {
+  max-width: 880px;
+  margin: 0 auto;
+  border-left: 1px solid #f0d5d8;
+  border-right: 1px solid #f0d5d8;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+#header {
+  padding: 28px 30px 22px;
+  background: #fef5f0;
+  border-bottom: 2px solid #f0d5d8;
+  text-align: center;
+}
+
+.header-deco {
+  width: 60px;
+  height: 1px;
+  background: #d4a84c;
+  margin: 0 auto 8px;
+  opacity: 0.5;
+}
+
+.header-deco:last-child {
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+#site-title {
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+#site-title a {
+  color: #d4828f;
+  text-decoration: none;
+}
+
+#site-title a:hover {
+  color: #d4a84c;
+}
+
+#site-desc {
+  font-size: 12px;
+  color: #b89440;
+  margin-top: 6px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+#nav {
+  background: #ffffff;
+  padding: 12px 28px;
+  border-bottom: 1px solid #f0d5d8;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+#nav a {
+  color: #9a8490;
+  text-decoration: none;
+}
+
+#nav a:hover {
+  color: #d4a84c;
+  text-decoration: underline;
+}
+
+#nav a.active {
+  color: #d4828f;
+  font-weight: bold;
+}
+
+#nav .sep {
+  color: #f0d5d8;
+  margin: 0 10px;
+}
+
+#main {
+  padding: 30px 32px;
+  min-height: calc(100vh - 180px);
+  background: #ffffff;
+}
+
+#footer {
+  border-top: 1px solid #f0d5d8;
+  padding: 13px 28px;
+  font-size: 13px;
+  color: #b89440;
+  background: #fef5f0;
+  text-align: center;
+}
+
+#footer a {
+  color: #d4828f;
+}
+
+h1 {
+  color: #d4828f;
+  font-weight: bold;
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+h2 {
+  color: #d4a84c;
+  font-weight: bold;
+  font-size: 19px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #f0d5d8;
+  padding-bottom: 7px;
+}
+
+h3 {
+  color: #b89440;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 9px;
+}
+
+h4 {
+  color: #4a3840;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+p { margin-bottom: 13px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid #f0d5d8;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background: #fef5f0;
+  color: #d4828f;
+  font-weight: bold;
+}
+
+td {
+  color: #4a3840;
+}
+
+tr:nth-child(even) td {
+  background: #fefaf5;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #f0d5d8;
+  margin: 15px 0;
+}
+
+ul, ol {
+  margin-left: 24px;
+  margin-bottom: 13px;
+}
+
+li { margin-bottom: 5px; }
+
+.about-grid {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin-bottom: 26px;
+}
+
+.about-img {
+  flex-shrink: 0;
+}
+
+.profile-img {
+  width: 115px;
+  height: auto;
+  max-height: 140px;
+  border: 2px solid #d4a84c;
+  display: block;
+}
+
+.about-text h2 {
+  border: none;
+  padding: 0;
+  margin-bottom: 9px;
+}
+
+.about-links {
+  margin-top: 17px;
+  font-size: 14px;
+}
+
+.about-links a {
+  margin-right: 18px;
+}
+
+.post-entry {
+  margin-bottom: 4px;
+}
+
+.post-entry h3 {
+  margin-bottom: 3px;
+  font-size: 15px;
+  color: #d4828f;
+}
+
+.post-date {
+  font-size: 13px;
+  color: #b89440;
+  margin-bottom: 6px;
+}
+
+.post-desc {
+  color: #9a8490;
+  margin-bottom: 9px;
+  font-size: 14px;
+}
+
+.pagination {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.pagination button {
+  background: #fef5f0;
+  color: #d4828f;
+  border: 1px solid #f0d5d8;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 13px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+.pagination button:hover {
+  background: #fce8e8;
+  color: #d4a84c;
+  border-color: #d4a84c;
+}
+
+.page-current {
+  color: #d4a84c;
+  font-weight: bold;
+  margin-right: 5px;
+  display: inline-block;
+}
+
+.post h1 {
+  margin-bottom: 6px;
+}
+
+.post-meta {
+  font-size: 13px;
+  color: #b89440;
+  margin-bottom: 0;
+}
+
+.post-content {
+  margin-top: 24px;
+  overflow-x: hidden;
+}
+
+.post-content p {
+  margin-bottom: 15px;
+}
+
+.post-content h2,
+.post-content h3 {
+  margin-top: 24px;
+}
+
+.post-content pre {
+  background: #fef5f0;
+  border: 1px solid #f0d5d8;
+  border-left: 3px solid #d4828f;
+  padding: 13px 16px;
+  overflow-x: auto;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #4a3840;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.post-content code {
+  background: #fef0ee;
+  border: 1px solid #f0d5d8;
+  padding: 1px 6px;
+  font-size: 14px;
+  color: #d4828f;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.post-content pre code {
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+
+.post-content img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.post-content blockquote {
+  border-left: 3px solid #d4a84c;
+  background: #fefaf5;
+  padding: 11px 18px;
+  color: #9a8490;
+  margin: 15px 0;
+}
+
+.repo-entry {
+  margin-bottom: 4px;
+}
+
+.repo-entry h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+  color: #d4828f;
+}
+
+.repo-desc {
+  color: #9a8490;
+  margin-bottom: 7px;
+  font-size: 14px;
+}
+
+.repo-meta {
+  font-size: 13px;
+  color: #b89440;
+  margin-bottom: 11px;
+}
+
+.repo-lang { color: #d4a84c; }
+.repo-fork { color: #b89440; }
+
+.page-note {
+  color: #b89440;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.resume-section {
+  margin-bottom: 30px;
+}
+
+.resume-section h3 {
+  color: #d4828f;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #f0d5d8;
+  padding-bottom: 6px;
+}
+
+.resume-entry {
+  margin-bottom: 20px;
+}
+
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 3px;
+}
+
+.resume-title {
+  color: #4a3840;
+  font-weight: bold;
+}
+
+.resume-period {
+  font-size: 13px;
+  color: #b89440;
+  flex-shrink: 0;
+}
+
+.resume-org {
+  color: #d4828f;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.resume-skills-label {
+  font-size: 12px;
+  color: #b89440;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.resume-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.skill-tag {
+  background: #fef5f0;
+  border: 1px solid #f0d5d8;
+  padding: 3px 10px;
+  font-size: 13px;
+  color: #d4828f;
+}
+
+.resume-download {
+  margin-bottom: 22px;
+  font-size: 14px;
+  color: #b89440;
+}
+
+.profile-placeholder {
+  width: 115px;
+  height: 115px;
+  background: #fef5f0;
+  border: 2px dashed #d4a84c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #b89440;
+  font-size: 11px;
+  text-align: center;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
