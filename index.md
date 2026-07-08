@@ -12,7 +12,7 @@ title: About
       {% endif %}
     {% endfor %}
     {% if profile_exists %}
-    <img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Biyanka Thejani" class="profile-img">
+    <img src="{{ '/assets/images/profile.JPG' | relative_url }}" alt="Biyanka Thejani" class="profile-img">
     {% else %}
     <div class="profile-placeholder">photo</div>
     {% endif %}
